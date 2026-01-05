@@ -1,3 +1,1 @@
-Welcome to the XamarinAndroidLauncher wiki!
-
-``
+Welcome to the XamarinAndroidLauncher Wiki!
